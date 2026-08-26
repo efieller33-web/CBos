@@ -1,0 +1,5 @@
+[Desktop Entry]
+Name=CBos
+Comment=CBos browser desktop
+Exec=/usr/local/bin/cbos-session
+Type=Application
